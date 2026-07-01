@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GCCCC｜全球跨境债权协作中心</title>
+  <meta name="description" content="连接全球律师与专业机构，为跨境债权追偿、属地律师协调、资产调查、诉讼仲裁及判决执行提供协作支持。" />
+  <link rel="canonical" href="https://gcccc.org/" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GCCCC" />
+  <meta property="og:title" content="GCCCC｜全球跨境债权协作中心" />
+  <meta property="og:description" content="Connecting Global Legal Expertise for Cross-Border Claims Recovery." />
+  <meta property="og:image" content="assets/img/og.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Organization JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Global Cross-Border Claims Cooperation Centre",
+    "alternateName": "全球跨境债权协作中心",
+    "legalName": "Global Cross-Border Claims Cooperation Centre Limited",
+    "url": "https://gcccc.org/",
+    "logo": "https://gcccc.org/assets/img/og.svg",
+    "slogan": "Bringing Hope to Every Good-Faith Creditor",
+    "email": "contact@gcccc.org",
+    "areaServed": "Global"
+  }
+  </script>
+</head>
+<body data-title-key="meta.title">
+  <div class="stars" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#home" aria-label="GCCCC home">
+        <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 3 8 9v11c0 10 6.8 16.5 16 21 9.2-4.5 16-11 16-21V9L24 3Z" stroke="#D6B36A" stroke-width="1.6" fill="rgba(214,179,106,0.06)"/>
+          <path d="M24 14v14M17 18h14M15 24h4l-2 4-2-4Zm14 0h4l-2 4-2-4Z" stroke="#F0D79A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="13" r="1.6" fill="#F0D79A"/>
+        </svg>
+        <span class="txt">
+          <b>GCCCC</b>
+          <small data-i18n="foot.legalName">全球跨境債權協作中心有限公司</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home" data-i18n="nav.home">首页</a>
+        <a href="#about" data-i18n="nav.about">关于我们</a>
+        <a href="#vision" data-i18n="nav.vision">愿景</a>
+        <a href="#network" data-i18n="nav.network">全球网络</a>
+        <a href="#services" data-i18n="nav.services">服务内容</a>
+        <a href="#join" data-i18n="nav.join">加入我们</a>
+        <a href="#contact" data-i18n="nav.contact">联系我们</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button data-lang="zh" class="on">中文</button>
+          <button data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-copy">
+          <h1>
+            <span data-i18n="hero.title">连接全球法律力量，推动跨境债权实现</span>
+            <span class="en" data-i18n="hero.titleEn">Connecting Global Legal Expertise for Cross-Border Claims Recovery</span>
+          </h1>
+          <p class="intro" data-i18n="hero.intro"></p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact"><span data-i18n="hero.cta1">寻求跨境协作</span></a>
+            <a class="btn btn-ghost" href="#join"><span data-i18n="hero.cta2">申请加入网络</span></a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg id="globe-svg" class="globe" viewBox="0 0 520 520" role="img" aria-label="Global network">
+            <defs>
+              <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#D6B36A" stop-opacity="0.1"/>
+                <stop offset="0.5" stop-color="#F0D79A" stop-opacity="0.9"/>
+                <stop offset="1" stop-color="#D6B36A" stop-opacity="0.1"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PURPOSE STRIP ============ -->
+    <section style="padding-top:0" aria-labelledby="purpose-h">
+      <div class="wrap">
+        <div class="notice" data-reveal style="justify-content:center;text-align:center;flex-direction:column;align-items:center">
+          <div class="eyebrow" data-i18n="purpose.eyebrow" style="margin:0">我们的初心</div>
+          <p id="purpose-h" style="font-family:var(--serif);font-size:clamp(24px,3.4vw,38px);color:var(--gold-light);line-height:1.25" data-i18n="purpose.big">帮助所有善良的债权人找到希望</p>
+          <p class="en" data-i18n="purpose.bigEn">Bringing Hope to Every Good-Faith Creditor</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow" data-i18n="about.eyebrow">关于 GCCCC</div>
+          <h2 id="about-h" data-i18n="about.h">一个跨境协作与资源协调平台</h2>
+          <div class="en" data-i18n="about.hEn">About GCCCC</div>
+          <p class="lead" data-i18n="about.p"></p>
+        </div>
+
+        <div class="notice" data-reveal style="margin-bottom:36px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3Z"/><path d="M12 8v5M12 16h.01" stroke-linecap="round"/></svg>
+          <div>
+            <p data-i18n="about.notice"></p>
+            <p class="en" data-i18n="about.noticeEn"></p>
+          </div>
+        </div>
+
+        <div class="grid cols-3">
+          <article class="card" data-reveal>
+            <h3 data-i18n="about.c1">跨境协作枢纽</h3>
+            <p data-i18n="about.c1d"></p>
+          </article>
+          <article class="card" data-reveal>
+            <h3 data-i18n="about.c2">本地专业连接</h3>
+            <p data-i18n="about.c2d"></p>
+          </article>
+          <article class="card" data-reveal>
+            <h3 data-i18n="about.c3">债权追收支持</h3>
+            <p data-i18n="about.c3d"></p>
+          </article>
+        </div>
+
+        <div style="margin-top:32px" data-reveal>
+          <div class="eyebrow" data-i18n="about.principles">核心原则</div>
+          <div class="pill-row">
+            <span class="pill" data-i18n="about.pv">专业 · 诚信 · 协作 · 公正 · 高效</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISION ============ -->
+    <section id="vision" aria-labelledby="vision-h">
+      <div class="wrap">
+        <div class="section-head" data-reveal style="max-width:820px;margin-inline:auto;text-align:center">
+          <div class="eyebrow" data-i18n="vision.eyebrow">初心与愿景</div>
+          <h2 id="vision-h" data-i18n="vision.h">我们的初心与愿景</h2>
+          <div class="en" data-i18n="vision.hEn">Our Purpose & Vision</div>
+        </div>
+
+        <div class="grid cols-2">
+          <article class="card" data-reveal>
+            <h3 data-i18n="vision.visionT">我们的愿景</h3>
+            <p data-i18n="vision.visionD"></p>
+          </article>
+          <article class="card" data-reveal>
+            <h3 data-i18n="vision.missionT">我们的使命</h3>
+            <p data-i18n="vision.missionD"></p>
+          </article>
+          <article class="card" data-reveal>
+            <h3 data-i18n="vision.valuesT">我们的价值观</h3>
+            <p data-i18n="vision.valuesD"></p>
+          </article>
+          <article class="card" data-reveal>
+            <h3 data-i18n="vision.believeT">我们相信</h3>
+            <p data-i18n="vision.believeD"></p>
+          </article>
+        </div>
+
+        <div class="grid cols-3" style="margin-top:22px">
+          <article class="card" data-reveal>
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3Z"/></svg></div>
+            <h3 data-i18n="vision.b1">信任是合作的基础</h3><p data-i18n="vision.b1d"></p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <h3 data-i18n="vision.b2">本地专业成就全球协作</h3><p data-i18n="vision.b2d"></p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 13-7.5 7.5a2.1 2.1 0 0 1-3-3L11 10M14 13l3 3M8 7l3 3M8 7 5 4M17 16l3 3"/></svg></div>
+            <h3 data-i18n="vision.b3">依法行动</h3><p data-i18n="vision.b3d"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NETWORK ============ -->
+    <section id="network" aria-labelledby="network-h">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow" data-i18n="network.eyebrow">全球网络</div>
+          <h2 id="network-h" data-i18n="network.h">全球协作网络</h2>
+          <div class="en" data-i18n="network.hEn">Global Cooperation Network</div>
+          <p class="lead" data-i18n="network.p"></p>
+        </div>
+
+        <div class="stats" data-reveal style="margin-bottom:34px">
+          <div class="stat"><div class="num"><span data-count="17">17</span><span class="plus">+</span></div><div class="label" data-i18n="network.stat1">国家和地区协作节点</div></div>
+          <div class="stat"><div class="num"><span data-count="80">80</span><span class="plus">+</span></div><div class="label" data-i18n="network.stat2">法律专业人士参与交流</div></div>
+          <div class="stat"><div class="num" style="font-size:clamp(24px,3.4vw,34px);letter-spacing:2px" data-i18n="network.grow">持续扩展</div><div class="label" data-i18n="network.stat3">网络持续扩展</div></div>
+        </div>
+
+        <figure class="map-wrap world-figure" data-reveal style="margin:0">
+          <svg id="world-svg" class="world" viewBox="0 55 1000 300" role="img" aria-label="Global cooperation map">
+            <defs>
+              <linearGradient id="linkGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#F0D79A" stop-opacity="0.9"/>
+                <stop offset="1" stop-color="#D6B36A" stop-opacity="0.25"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </figure>
+
+        <!-- mobile fallback -->
+        <div class="node-list" aria-label="Cooperation nodes">
+          <div class="grid" id="node-list-grid"></div>
+        </div>
+
+        <div style="margin-top:44px">
+          <div class="eyebrow" data-i18n="network.regionsH" data-reveal>覆盖区域</div>
+          <div class="grid cols-3" id="regions-grid"></div>
+        </div>
+
+        <div style="margin-top:44px">
+          <div class="eyebrow" data-i18n="network.howH" data-reveal>网络如何运作</div>
+          <div class="grid cols-3">
+            <article class="card" data-reveal><h3 data-i18n="network.how1">伙伴连接</h3><p data-i18n="network.how1d"></p></article>
+            <article class="card" data-reveal><h3 data-i18n="network.how2">本地协同</h3><p data-i18n="network.how2d"></p></article>
+            <article class="card" data-reveal><h3 data-i18n="network.how3">多法域协作</h3><p data-i18n="network.how3d"></p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" aria-labelledby="services-h">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow" data-i18n="services.eyebrow">服务与协作范围</div>
+          <h2 id="services-h" data-i18n="services.h">服务与协作范围</h2>
+          <div class="en" data-i18n="services.hEn">Services & Cooperation</div>
+          <p class="lead" data-i18n="services.p"></p>
+        </div>
+
+        <div class="grid cols-3" id="services-grid"></div>
+
+        <div style="margin-top:56px">
+          <div class="section-head" data-reveal style="margin-bottom:36px">
+            <div class="eyebrow" data-i18n="services.flowHEn">五步协作流程</div>
+            <h3 style="font-size:clamp(22px,3vw,30px)" data-i18n="services.flowH">五步协作流程</h3>
+          </div>
+          <div class="steps" id="proc-steps" data-reveal></div>
+          <div class="notice" data-reveal style="margin-top:32px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01" stroke-linecap="round"/></svg>
+            <p data-i18n="services.note"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOIN ============ -->
+    <section id="join" aria-labelledby="join-h">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow" data-i18n="join.eyebrow">加入我们</div>
+          <h2 id="join-h" data-i18n="join.h">加入全球协作网络</h2>
+          <div class="en" data-i18n="join.hEn">Join the GCCCC Network</div>
+          <p class="lead" data-i18n="join.p"></p>
+        </div>
+
+        <div class="grid cols-2" style="align-items:start">
+          <div data-reveal>
+            <div class="eyebrow" data-i18n="join.advH">合作优势</div>
+            <div class="card" style="padding:26px 28px">
+              <div class="mini" style="border-bottom:1px solid var(--border-soft);padding-bottom:14px;margin-bottom:14px"><span class="chk">✦</span><div><b data-i18n="join.a1">全球合作机会</b><span data-i18n="join.a1d"></span></div></div>
+              <div class="mini" style="border-bottom:1px solid var(--border-soft);padding-bottom:14px;margin-bottom:14px"><span class="chk">✦</span><div><b data-i18n="join.a2">跨境案件对接</b><span data-i18n="join.a2d"></span></div></div>
+              <div class="mini" style="border-bottom:1px solid var(--border-soft);padding-bottom:14px;margin-bottom:14px"><span class="chk">✦</span><div><b data-i18n="join.a3">网络展示</b><span data-i18n="join.a3d"></span></div></div>
+              <div class="mini" style="border-bottom:1px solid var(--border-soft);padding-bottom:14px;margin-bottom:14px"><span class="chk">✦</span><div><b data-i18n="join.a4">专业交流</b><span data-i18n="join.a4d"></span></div></div>
+              <div class="mini"><span class="chk">✦</span><div><b data-i18n="join.a5">长期合作</b><span data-i18n="join.a5d"></span></div></div>
+            </div>
+          </div>
+          <div data-reveal>
+            <div class="eyebrow" data-i18n="join.condH">加入条件</div>
+            <div class="grid" style="gap:10px">
+              <div class="node-item"><span class="d hub"></span><span data-i18n="join.c1">合法执业或设立</span></div>
+              <div class="node-item"><span class="d hub"></span><span data-i18n="join.c2">具备相关经验</span></div>
+              <div class="node-item"><span class="d hub"></span><span data-i18n="join.c3">接受资质核验</span></div>
+              <div class="node-item"><span class="d hub"></span><span data-i18n="join.c4">遵守保密义务</span></div>
+              <div class="node-item"><span class="d hub"></span><span data-i18n="join.c5">费用与合作透明</span></div>
+              <div class="node-item"><span class="d hub"></span><span data-i18n="join.c6">具备工作语言沟通能力</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:48px">
+          <div class="eyebrow" data-i18n="join.stepsH" data-reveal>四步加入流程</div>
+          <div class="steps" data-reveal style="grid-template-columns:repeat(4,1fr)">
+            <span class="line"></span>
+            <div class="step"><h4 data-i18n="join.s1">提交申请</h4></div>
+            <div class="step"><h4 data-i18n="join.s2">资格审核</h4></div>
+            <div class="step"><h4 data-i18n="join.s3">沟通交流</h4></div>
+            <div class="step"><h4 data-i18n="join.s4">正式加入</h4></div>
+          </div>
+        </div>
+
+        <!-- application form -->
+        <div style="margin-top:48px;max-width:760px" data-reveal>
+          <div class="eyebrow" data-i18n="join.formH">合作申请表</div>
+          <form class="form-card" data-gcccc-form>
+            <div class="form-2col">
+              <div class="field"><label><span data-i18n="f.name">姓名</span> <span class="req">*</span></label><input type="text" name="name" data-required><div class="err" data-i18n="f.errRequired"></div></div>
+              <div class="field"><label><span data-i18n="f.org">机构</span> <span class="req">*</span></label><input type="text" name="organization" data-required><div class="err" data-i18n="f.errRequired"></div></div>
+            </div>
+            <div class="form-2col">
+              <div class="field"><label><span data-i18n="f.country">国家或地区</span> <span class="req">*</span></label><input type="text" name="country" data-required><div class="err" data-i18n="f.errRequired"></div></div>
+              <div class="field"><label><span data-i18n="f.qualif">执业资格</span></label><input type="text" name="qualification"></div>
+            </div>
+            <div class="form-2col">
+              <div class="field"><label><span data-i18n="f.field">专长领域</span></label><input type="text" name="expertise"></div>
+              <div class="field"><label><span data-i18n="f.email">邮箱</span> <span class="req">*</span></label><input type="email" name="email" data-required><div class="err" data-i18n="f.errEmail"></div></div>
+            </div>
+            <div class="field"><label><span data-i18n="f.bio">简介</span></label><textarea name="bio"></textarea></div>
+            <label class="consent"><input type="checkbox" name="consent" data-required><span data-i18n="f.consent"></span></label>
+            <button type="submit" class="btn btn-primary" data-i18n="f.submit">提交</button>
+            <div class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div class="eyebrow" data-i18n="contact.eyebrow">联系我们</div>
+          <h2 id="contact-h" data-i18n="contact.h">联系我们</h2>
+          <div class="en" data-i18n="contact.hEn">Contact Us</div>
+          <p class="lead" data-i18n="contact.p"></p>
+        </div>
+
+        <div class="contact-grid">
+          <div data-reveal>
+            <div class="cta" style="margin-bottom:24px">
+              <button class="btn btn-primary" data-tab="coop" data-i18n="contact.tab1">案件协作咨询</button>
+              <button class="btn btn-ghost" data-tab="join" data-i18n="contact.tab2">合作加入申请</button>
+            </div>
+            <form class="form-card" data-gcccc-form>
+              <div class="form-2col">
+                <div class="field"><label><span data-i18n="f.name">姓名</span> <span class="req">*</span></label><input type="text" name="name" data-required><div class="err" data-i18n="f.errRequired"></div></div>
+                <div class="field"><label><span data-i18n="f.org">公司或机构</span></label><input type="text" name="organization"></div>
+              </div>
+              <div class="form-2col">
+                <div class="field"><label><span data-i18n="f.country">国家或地区</span></label><input type="text" name="country"></div>
+                <div class="field"><label><span data-i18n="f.email">邮箱</span> <span class="req">*</span></label><input type="email" name="email" data-required><div class="err" data-i18n="f.errEmail"></div></div>
+              </div>
+              <div class="field"><label><span data-i18n="f.subject">主题</span></label>
+                <select id="contact-subject" name="subject">
+                  <option value="coop" data-i18n="f.subjCoop">案件协作咨询</option>
+                  <option value="join" data-i18n="f.subjJoin">合作加入申请</option>
+                  <option value="other" data-i18n="f.subjOther">其他</option>
+                </select>
+              </div>
+              <div class="field"><label><span data-i18n="f.message">留言</span> <span class="req">*</span></label><textarea name="message" data-required></textarea><div class="err" data-i18n="f.errRequired"></div></div>
+              <label class="consent"><input type="checkbox" name="consent" data-required><span data-i18n="f.consent"></span></label>
+              <button type="submit" class="btn btn-primary" data-i18n="f.submit">提交</button>
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <aside data-reveal>
+            <div class="eyebrow" data-i18n="contact.infoH">联系方式</div>
+            <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span class="k" data-i18n="ci.general">综合咨询</span><span class="v">contact@gcccc.org</span></div>
+            <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span class="k" data-i18n="ci.claims">案件协作</span><span class="v">claims@gcccc.org</span></div>
+            <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span class="k" data-i18n="ci.partners">合作加入</span><span class="v">partners@gcccc.org</span></div>
+            <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="k" data-i18n="ci.whatsapp">WhatsApp</span><span class="v ph" data-i18n="ci.tbd">待补充</span></div>
+            <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="k" data-i18n="ci.wechat">微信</span><span class="v ph" data-i18n="ci.tbd">待补充</span></div>
+            <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg><span class="k" data-i18n="ci.linkedin">LinkedIn</span><span class="v ph" data-i18n="ci.tbd">待补充</span></div>
+            <div class="info-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span class="k" data-i18n="ci.address">香港通信地址</span><span class="v ph" data-i18n="ci.tbd">待补充</span></div>
+
+            <div class="qr-box">
+              <div class="frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" style="width:40px;height:40px"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M20 14v.01M14 20v.01M20 20v.01M17 17v.01"/></svg></div>
+              <div data-i18n="ci.qr">二维码占位 · 待替换</div>
+              <div style="margin-top:4px;opacity:.7" data-i18n="ci.qrNote"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-h">
+      <div class="wrap" data-reveal>
+        <h2 id="cta-h" data-i18n="cta.h">共建可信赖的跨境债权协作网络</h2>
+        <div class="cta">
+          <a class="btn btn-primary" href="#join" data-i18n="cta.btn1">申请加入网络</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="cta.btn2">寻求跨境协作</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px">
+            <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 3 8 9v11c0 10 6.8 16.5 16 21 9.2-4.5 16-11 16-21V9L24 3Z" stroke="#D6B36A" stroke-width="1.6" fill="rgba(214,179,106,0.06)"/><path d="M24 14v14M17 18h14M15 24h4l-2 4-2-4Zm14 0h4l-2 4-2-4Z" stroke="#F0D79A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="txt"><b>GCCCC</b></span>
+          </div>
+          <p style="color:var(--ink);font-size:14px" data-i18n="foot.legalName">全球跨境債權協作中心有限公司</p>
+          <p style="color:var(--muted);font-size:13px;margin-top:2px" data-i18n="foot.legalEn">Global Cross-Border Claims Cooperation Centre Limited</p>
+          <p class="foot-legal" data-i18n="foot.tagline"></p>
+        </div>
+        <div>
+          <h5 data-i18n="foot.explore">浏览</h5>
+          <a href="#about" data-i18n="nav.about">关于我们</a>
+          <a href="#vision" data-i18n="nav.vision">愿景</a>
+          <a href="#network" data-i18n="nav.network">全球网络</a>
+          <a href="#services" data-i18n="nav.services">服务内容</a>
+          <a href="#join" data-i18n="nav.join">加入我们</a>
+        </div>
+        <div>
+          <h5 data-i18n="foot.legal">法律</h5>
+          <a href="privacy.html" data-i18n="foot.privacy">隐私政策</a>
+          <a href="terms.html" data-i18n="foot.terms">使用条款</a>
+          <a href="disclaimer.html" data-i18n="foot.disclaimer">免责声明</a>
+          <a href="#contact" data-i18n="nav.contact">联系我们</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="year">2025</span> GCCCC · <span data-i18n="foot.legalName">全球跨境債權協作中心有限公司</span> · <span data-i18n="foot.rights">版权所有。</span></span>
+        <span data-i18n="foot.note"></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
