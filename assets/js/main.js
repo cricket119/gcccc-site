@@ -285,7 +285,7 @@
     function resize() {
       c.width = window.innerWidth; c.height = window.innerHeight;
       stars = [];
-      var n = Math.min(120, Math.floor(c.width * c.height / 14000));
+      var n = Math.min(90, Math.floor(c.width * c.height / 22000));
       for (var i = 0; i < n; i++) {
         stars.push({ x: Math.random() * c.width, y: Math.random() * c.height, r: Math.random() * 1.3 + 0.2, a: Math.random(), s: Math.random() * 0.02 + 0.004 });
       }
@@ -293,9 +293,9 @@
     function draw() {
       ctx.clearRect(0, 0, c.width, c.height);
       stars.forEach(function (st) {
-        st.a += st.s; var op = 0.35 + Math.abs(Math.sin(st.a)) * 0.5;
+        st.a += st.s; var op = 0.10 + Math.abs(Math.sin(st.a)) * 0.28;
         ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, 6.28);
-        ctx.fillStyle = "rgba(214,179,106," + op.toFixed(2) + ")"; ctx.fill();
+        ctx.fillStyle = "rgba(184,146,61," + op.toFixed(2) + ")"; ctx.fill();
       });
       requestAnimationFrame(draw);
     }
